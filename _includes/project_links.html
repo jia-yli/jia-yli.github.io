@@ -1,0 +1,9 @@
+{% if include.source.publication_link %}
+  <a href="{{ include.source.publication_link }}">{{ include.source.paper_label | default: 'Paper' }}</a>
+{% endif %}
+{% if include.source.github_url %}
+  <a href="{{ include.source.github_url }}">Code</a>
+{% endif %}
+{% if include.source.report_pdf %}
+  <a href="{{ include.source.report_pdf | prepend: '/assets/pdf/' | relative_url }}">Report</a>
+{% endif %}

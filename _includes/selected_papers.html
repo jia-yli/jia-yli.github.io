@@ -1,4 +1,19 @@
-
-          <div class="publications">
-            {% bibliography -f {{ site.scholar.bibliography }} --group_by none --query @*[selected=true]* %}
-          </div>
+{% assign featured = site.projects | where: "featured", true | sort: "importance" | reverse %}
+{% for project in featured %}
+  <article class="highlight-row">
+    <a class="highlight-figure" href="{{ project.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      {% include project_image.html %}
+    </a>
+    <div>
+      <header class="highlight-title">
+        <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+        <span>{{ project.venue }}</span>
+      </header>
+      {{ project.highlight | markdownify }}
+      <div class="resource-links">
+        <a href="{{ project.url | relative_url }}">Project</a>
+        {% include project_links.html source=project %}
+      </div>
+    </div>
+  </article>
+{% endfor %}

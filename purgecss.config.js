@@ -1,4 +1,5 @@
 module.exports = {
+    safelist: { greedy: [/data-theme/, /details\[open\]/] },
     content: [
         "_site/**/*.html",
         "_site/**/*.js"

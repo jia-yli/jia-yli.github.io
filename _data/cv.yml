@@ -1,97 +1,65 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
-
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
+    - title: PhD student in Computer Science
+      institution: ETH Zurich
+      year: Sep 2024 – Present
+      maindescription: Scalable Parallel Computing Laboratory (SPCL), advised by Prof. Torsten Hoefler
+    - title: MSc in Quantum Engineering
+      institution: ETH Zurich
+      year: Sep 2021 – May 2024
+    - title: BSc in Physics
+      institution: Peking University
+      year: Sep 2017 – Jul 2021
 
-- title: Experience
+- title: Research
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+    - title: '<a href="/projects/pointzip/">PointZip</a>'
+      year: 2026
+      institution: First author · arXiv preprint
+      maindescription: Designed a two-stage compressor that enforces a separate error bound at each grid point. PointZip achieved 69.3× compression on core ERA5 variables and reduced write bandwidth requirements by 72× on ICON output.
+    - title: '<a href="/projects/streamdedup/">StreamDedup</a>'
+      year: 2026
+      institution: First author · ACM TRETS
+      maindescription: Built an FPGA pipeline for inline deduplication and compression with RDMA lookups across storage nodes. Aggregate write throughput reached nearly 1 Tb/s across ten nodes.
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Industry experience
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: Digital IC Design Intern, ML Acceleration
+      institution: Huawei Zurich Research Center
+      year: Oct 2022 – Mar 2023
+      description:
+        - Co-designed Ascend’s <a href="/projects/ascend-data-mover/">Smart Data Mover</a> and developed CUDA and TIK kernels.
+        - Accelerated EfficientDet convolutions by up to 7× and matrix multiplication in a recommendation model by up to 10% on Ascend.
 
-- title: Honors and Awards
+- title: Engineering projects
   type: time_table
   contents:
-    - year: 1921
-      items: 
-        - Nobel Prize in Physics 
-        - Matteucci Medal
-    - year: 2029
-      items: 
-        - Max Planck Medal
+    - title: '<a href="/projects/event-vision/">Event-based vision</a>'
+      year: 2023 – 2024
+      maindescription: Designed the sensor board and implemented CUDA kernels for a dual-camera system on NVIDIA Jetson. End-to-end object detection and tracking took under 30 ms.
+    - title: '<a href="/projects/stochastic-rounding/">RISC-V stochastic rounding</a> and <a href="/projects/eclipse/">Eclipse SoC</a>'
+      year: 2022 – 2023
+      maindescription: Designed a transprecision stochastic rounding unit and integrated it into CVFPU and the Eclipse RISC-V SoC. Verified the RTL and completed physical design for tapeout in TSMC 65 nm. Measured 370 MHz at 1.2 V on an ASIC tester after fabrication.
 
-- title: Academic Interests
-  type: nested_list
+- title: Technical skills
+  type: map
   contents:
-    - title: Topic 1.
-      items: 
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
+    - name: Programming
+      value: C++, C, Python, Julia, CUDA, Scala, SystemVerilog, Bash
+    - name: ML and GPU computing
+      value: PyTorch, Triton, JAX, CUTLASS, Nsight Systems, Nsight Compute
+    - name: Systems and HPC
+      value: MPI, RDMA, Linux kernel development, Slurm, Docker, MFEM
+    - name: Hardware design
+      value: FPGA, ASIC, RISC-V, SpinalHDL, Vivado, Verilator, Innovus
 
-- title: Other Interests
-  type: list
+- title: Teaching and honors
+  type: map
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - name: ETH Zurich
+      value: Teaching assistant and supervisor of student projects
+    - name: Chinese Physics Olympiad
+      value: Silver medal (2015), silver medal (2016)

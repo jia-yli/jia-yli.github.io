@@ -1,0 +1,7 @@
+{% if project.preview %}
+  <div class="wind-comparison">
+    <img src="{{ project.preview | relative_url }}" alt="">
+  </div>
+{% elsif project.img %}
+  <img src="{{ project.img | relative_url }}" alt=""{% if project.photo %} class="cover-photo"{% endif %}>
+{% endif %}

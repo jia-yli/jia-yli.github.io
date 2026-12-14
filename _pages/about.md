@@ -1,26 +1,18 @@
 ---
 layout: about
-title: About Me
+title: About
 permalink: /
-subtitle: Currenly a Master's Student at <a href='https://ethz.ch/en.html'>ETH Zürich</a>.
-cv_pdf: CV_JiayongLi.pdf
-
+nav: true
+nav_order: 0
+subtitle: PhD student in Computer Science at ETH Zurich
 profile:
-  align: right
   image: me-pic.png
-  image_circular: false # crops the image to make it circular
-  # more_info: >
-  #   <p>Msc Quantum Engineering</p>
-  #   <p>Bsc Physics</p>
-
-news: false  # includes a list of news items
-latest_posts: false  # includes a list of the newest posts
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true  # includes social icons at the bottom of the page
+social: true
+selected_papers: true
 ---
 
-I am doing my Master’s in <a href='https://master-qe.ethz.ch/'>MSc Quantum Engineering</a> at D-ITET(Electrical Engineering Department), ETH Zürich, Zürich, Switzerland. I did some projects in [Hardware Acceleration for Machine Learning and System Tasks]({{ "/projects/" | relative_url }})(both ASIC and FPGA, including one tapeout), [Event-based Cameras]({{ "/projects/" | relative_url }})(PCB and software, including image stitching and object detection algorithm), and [Virtual Reality]({{ "/projects/" | relative_url }})(dynamic mesh rendering from neural implicit representations).
+I’m a member of the [Scalable Parallel Computing Laboratory (SPCL)](https://spcl.inf.ethz.ch/), advised by [Torsten Hoefler](https://htor.inf.ethz.ch/).
 
-Before this, I did my bachelor’s in Physics at Peking University, Beijing, China. I did some projects in [Topological Photonics]({{ "/projects/" | relative_url }})(simulation on bound states in the continuum and polarization vortices).
+I study how to reduce data movement in high-performance computing and machine learning systems. My work spans algorithms and computer architecture, from compressing climate data to building FPGA accelerators for distributed storage.
 
-You can go to [My Projects]({{ "/projects/" | relative_url }}) to see the details of those projects and related publications.
+I hold an MSc in Quantum Engineering from ETH Zurich and a BSc in Physics from Peking University. During my master’s, I worked on AI accelerators at Huawei in Zurich.

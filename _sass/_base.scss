@@ -352,7 +352,7 @@ blockquote {
   text-align: center;
 
   .contact-icons {
-    font-size: 2.5rem;
+    font-size: 4rem;
 
     a {
       i::before {
@@ -1058,33 +1058,3 @@ nav[data-toggle="toc"] {
     padding-top: 0.5rem;
   }
 }
-
-.pdf-cv-container {
-  display: flex;
-  flex-direction: column; // Stack children vertically
-  align-items: center; // Center align horizontally
-  float: right;
-
-  .pdf-icon {
-    font-size: 36px; // Adjust the font size to make the icon smaller
-    margin-bottom: 5px; // Space between the icon and the text
-  }
-
-  .cv-text {
-    // font-family: monospace;
-    font-size: 16px;
-  }
-}
-
-.icon-container {
-  float: right;
-  display: flex;
-  align-items: center;
-
-  .icon-link {
-      font-size: 36px; // Adjust based on your preference
-      margin-left: 10px; // Space between icons
-
-  }
-}
-
